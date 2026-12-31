@@ -1,0 +1,20 @@
+{
+  "revision": 1,
+  "chat": {
+    "title": "DeskForge · 客户会话",
+    "fields": ["account", "customer", "message", "draft", "status", "approval", "receipt"],
+    "actions": {
+      "draft": ["account", "customer", "message", "draft"],
+      "status": ["account", "customer", "message", "draft"],
+      "send": ["account", "customer", "message", "draft", "approval", "receipt"]
+    }
+  },
+  "orders": {
+    "title": "DeskForge · 订单查询",
+    "fields": ["account", "query", "result", "count"],
+    "actions": {
+      "query": ["account", "query"],
+      "lookup": ["account", "query", "count"]
+    }
+  }
+}
